@@ -11,3 +11,6 @@ Run it yourself: `node test.mjs && node build.mjs`, then serve `_site`. There is
 5. When you own the domain: change `url`, then add the domain under Settings, Pages, Custom domain.
 
 Fonts: Young Serif and Hanken Grotesk, both SIL Open Font License.
+
+## Cards, signs and ads
+`print/make.py` makes them all. Change the name, phone or couple with its options (see the top of the file).
